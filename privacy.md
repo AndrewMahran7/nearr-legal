@@ -1,76 +1,105 @@
 # Nearr Privacy Policy
 
-Draft for internal production readiness only. Lawyer review required before public launch.
-
-Effective date: May 2, 2026
+Effective date: August 19, 2026
 
 ## 1. Overview
 
-Nearr collects and uses a limited amount of information so the app can authenticate accounts, save places, display them on a map, and optionally send nearby reminders.
+Nearr helps people save real-world places they discover online, see them on a map, and get reminded when they're nearby. This policy explains what information Nearr collects, how it's used, and the choices you have.
 
-## 2. What Nearr Collects
+## 2. Information You Provide
 
-Nearr may collect:
+Nearr may collect information you provide directly, including:
 
-- account information such as email address
-- saved places
-- source URLs
-- notes users add
-- reminder and notification settings
-- location permission status
-- current or approximate location when needed for nearby reminders
-- lightweight product analytics events and app diagnostics used to debug and improve the product
+- account information, such as your email address
+- notes you add to saved places
+- saved places and the links or content you shared to create them
+- messages you send to support
 
-## 3. How Data Is Used
+## 3. Information Nearr Generates
 
-Nearr uses data for account authentication, saving and organizing places, showing the map and list, powering nearby reminders, and improving reliability.
+As you use Nearr, the app may generate and store:
 
-Nearr does not sell personal data.
+- save and share events (what you saved, and when)
+- recognition results — the place or places Nearr identified from shared content
+- reminder and notification settings, and whether reminders were delivered
+- app diagnostics and lightweight product analytics used to debug issues and improve reliability
 
-## 4. Location Data
+## 4. Shared Social Content
 
-Nearr uses location to check whether a user is near places they saved so the app can support nearby reminders.
+When you share a video or post to Nearr — from Instagram, TikTok, Facebook, or elsewhere — Nearr may process information from that content to identify the real-world place or places it shows, including:
 
-Users can disable location access in device settings at any time. If they do, nearby reminders may not work.
+- the source URL
+- the caption or description
+- available location metadata
+- the video or media itself
+- audio from the video, including transcription
+- text visible in the video's frames
+- representative frames or images extracted from the video
+- clues derived from any of the above
 
-## 5. Notifications
+Nearr uses this information only to identify and save the place(s) shown. Sharing content to Nearr doesn't give Nearr ownership over that content, and Nearr isn't the source of it — it belongs to whoever posted it.
 
-If enabled, Nearr may send nearby reminders and test notifications. Delivery depends on device, operating system, and provider behavior and is not guaranteed.
+## 5. Automated and AI-Assisted Processing
 
-## 6. Service Providers and Linked Services
+Nearr uses automated systems, which may include AI/machine-learning service providers, to analyze shared media and identify likely real-world places. This processing may not always be accurate — see the Terms of Service for more on that.
 
-Nearr may use Supabase for backend services, authentication, and database storage.
+Which providers power this analysis may change over time as the product evolves; this policy will be updated to reflect material changes.
 
-Nearr may use Resend or another SMTP/email provider to send sign-in emails or service messages.
+## 6. Location Data
 
-Nearr may use Google Maps or Places APIs and Apple or Google mapping services to display maps, place details, or directions links.
+Nearr uses location, where permitted, to reason about the places you've saved and to power nearby reminders — for example, to check whether you're near a place you saved.
 
-Instagram and TikTok links may be stored as source URLs when users save content from those services.
+Location access is controlled through iOS permissions. You can change or revoke location access at any time in Settings; if you do, nearby reminders may not work correctly.
 
-If enabled in a native iOS build, Nearr may also process shared URLs from the iOS share sheet and hand those URLs into the app or related backend services.
+## 7. Notifications
 
-## 7. Sharing and Disclosure
+If enabled, Nearr may send nearby reminders and other service notifications. Delivery depends on your device, operating system, connectivity, and provider behavior, and isn't guaranteed.
 
-Nearr shares data only with service providers needed to operate the app or when required by law, legal process, or to protect users, the service, or legal rights.
+## 8. Website Attribution
 
-## 8. Retention and Deletion
+The Nearr website may track how visitors arrive — for example, from a creator's link or a campaign — using UTM parameters, a creator identifier, a video/campaign identifier, or similar referral data included in the URL. This information may be stored in a first-party browser cookie for up to 90 days so it can be measured and, where relevant, connected to your later actions on the site (like tapping the App Store link).
 
-Users can delete saved places inside the app. Some backup, operational, or log data may persist for a limited time.
+This attribution data is separate from the account and product data described above, and is used for measuring how people find Nearr — not to identify you personally.
 
-For account deletion or privacy requests, contact support@nearr.app.
+## 9. Service Providers
 
-## 9. Children
+Nearr works with service providers to operate the app and website, which may include:
 
-Nearr is not intended for children under 13.
+- Supabase, for backend services, authentication, and database storage
+- Railway or other cloud infrastructure providers, for hosting backend services
+- AI/model providers, to help analyze shared content and identify places
+- Google Maps or Places APIs, and Apple Maps, to display maps, place details, and directions
+- email delivery providers, to send sign-in and service emails
+- analytics and diagnostic providers, to help understand and improve product reliability
 
-## 10. Security
+Nearr shares data with these providers only as needed to operate the product.
 
-Nearr uses reasonable administrative, technical, and organizational safeguards, but no system is completely secure.
+## 10. Sharing and Disclosure
 
-## 11. Changes
+Nearr does not sell personal data. Nearr shares data only with the service providers described above, or when required by law, legal process, or to protect users, the service, or Nearr's legal rights.
 
-This policy may be updated over time.
+## 11. Retention
 
-## 12. Contact
+Nearr retains information for as long as needed to provide the service, comply with legal obligations, resolve disputes, prevent abuse, and maintain reasonable operational and security records. When information is no longer needed for these purposes, it's deleted or anonymized.
 
-Questions about privacy can be sent to support@nearr.app.
+## 12. Account and Data Deletion
+
+You can delete your account directly from within the Nearr app. Deleting your account removes your saved places, notes, and account information, subject to the retention needs described above.
+
+If you have trouble deleting your account in-app, or have another privacy-related request, contact andrew.mahran@icloud.com.
+
+## 13. Children
+
+Nearr is not intended for children under 13, and Nearr does not knowingly collect information from children under 13.
+
+## 14. Security
+
+Nearr uses reasonable administrative, technical, and organizational safeguards to protect your information. No system is completely secure, and Nearr can't guarantee absolute security.
+
+## 15. Changes
+
+This policy may be updated from time to time. Material changes will be reflected here with an updated effective date.
+
+## 16. Contact
+
+Questions about this policy or your information can be sent to andrew.mahran@icloud.com.

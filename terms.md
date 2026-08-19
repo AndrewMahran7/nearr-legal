@@ -1,69 +1,63 @@
 # Nearr Terms of Service
 
-Draft for internal production readiness only. Lawyer review required before public launch.
-
-Effective date: May 2, 2026
+Effective date: August 19, 2026
 
 ## 1. Overview
 
-Nearr is a mobile app that helps users save restaurants and other places they discover online, organize them on a map, and optionally receive nearby reminders if those permissions are enabled.
-
-Nearr is still an early-stage product. Features may change, break, or be removed.
+Nearr is a mobile app that helps you save real-world places you discover online — restaurants, hikes, beaches, hotels, and other places — identify places shown in videos and posts even when they aren't named, organize them on a map, and optionally receive nearby reminders.
 
 ## 2. Accounts
 
-You are responsible for maintaining access to your account and device.
-
-You must provide accurate account information and use Nearr only in compliance with applicable law.
+You're responsible for maintaining access to your account and device, and for providing accurate account information. You must use Nearr in compliance with applicable law.
 
 ## 3. What Nearr Does
 
-Nearr lets users save places from links, social content, and manual search.
+Nearr lets you save places from links, shared social content, and manual search.
 
-Nearr may use automated extraction to identify possible places from links or source content.
+When you share a video or post, Nearr may use automated analysis — including visual, audio, caption/text, and location clues — to identify the real-world place or places it shows. A single video or post may correspond to more than one place; where that happens, Nearr may surface more than one candidate location.
 
-Nearr may show saved places on a map and may send nearby reminders if notifications and location permissions are enabled.
+Nearr may show saved places on a map and send nearby reminders if notifications and location permissions are enabled.
 
-## 4. Important Limitations
+## 4. Automated Identification and Its Limits
 
-Place extraction may be incomplete, ambiguous, or wrong.
+Place identification is automated and may be incomplete, ambiguous, or wrong — especially for videos with few or unclear clues. Where a match isn't certain, Nearr may present its best available leads rather than a single definitive answer. Verify important details, like an address, hours, or whether a place is currently open, before relying on them.
 
-Nearby reminders may be delayed, inaccurate, or not delivered at all. They depend on device settings, operating system behavior, permissions, connectivity, and third-party services.
+Nearby reminders may be delayed, inaccurate, or not delivered at all, depending on device settings, operating system behavior, permissions, connectivity, and third-party services.
 
 Nearr should not be relied on for safety-critical, emergency, navigation, medical, or time-sensitive purposes.
 
-## 5. Third-Party Services
+## 5. Third-Party Services and Content
 
-Nearr may interact with or link to third-party services such as Instagram, TikTok, Google Maps, Apple Maps, Supabase, and email providers such as Resend or SMTP services.
+Nearr may interact with or link to third-party services, including Instagram, TikTok, Facebook, Google Maps, Apple Maps, Supabase, and email or hosting providers. Place details, addresses, hours, and directions may come from third-party data providers and may be inaccurate or outdated.
 
-Nearr is not affiliated with, endorsed by, or sponsored by Instagram, TikTok, Google, Apple, Supabase, Resend, or any restaurant, venue, or business shown in the app.
+Nearr is not affiliated with, endorsed by, or sponsored by Instagram, TikTok, Facebook, Meta, Google, Apple, or any restaurant, venue, or business shown in the app. All trademarks belong to their respective owners.
 
-## 6. User Data and Conduct
+You may only share or save content you have the right to access and share. Saving content to Nearr doesn't give you or Nearr any ownership over that content — it remains the property of whoever created or posted it.
 
-Users may save links, source URLs, notes, and places in Nearr.
+## 6. User Conduct
 
-Users must not use Nearr for illegal, harmful, abusive, fraudulent, or infringing activity.
+You must not use Nearr for illegal, harmful, abusive, fraudulent, or infringing activity.
 
 ## 7. Location and Notifications
 
-Users control notification and location permissions in device settings.
-
-Nearby reminders require notification permission and location access, including background or Always access on some devices.
+You control notification and location permissions through your device settings. Nearby reminders require notification permission and location access, including background access on some devices.
 
 ## 8. Suspension or Termination
 
 Nearr may suspend, limit, or terminate access if the service is being misused, used illegally, or creating material risk to the product or other users.
 
-## 9. Limitation of Liability
+## 9. Changes to the Service
 
-Nearr is provided on an as-is and as-available basis to the maximum extent allowed by law.
+Nearr may add, modify, or remove features over time, and the service may occasionally be unavailable.
 
-To the fullest extent permitted by law, Nearr and its operators will not be liable for indirect, incidental, special, consequential, exemplary, or punitive damages, or for lost data, lost profits, or missed opportunities arising from the use of the app.
+## 10. Limitation of Liability
 
-## 10. Changes
+Nearr is provided on an as-is and as-available basis to the maximum extent permitted by law. To the fullest extent permitted by law, Nearr and its operators are not liable for indirect, incidental, special, consequential, exemplary, or punitive damages, or for lost data, lost profits, or missed opportunities arising from use of the app.
 
-Nearr may update these Terms over time. The current version date should be shown in the app or related materials.
+## 11. Changes to These Terms
 
-## 11. Contact
+Nearr may update these Terms over time. The current version's effective date is shown above.
 
-Questions about these Terms can be sent to support@nearr.app.
+## 12. Contact
+
+Questions about these Terms can be sent to andrew.mahran@icloud.com.

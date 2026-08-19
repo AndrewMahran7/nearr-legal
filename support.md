@@ -23,11 +23,11 @@ When contacting support, please include as much detail as you can:
 
 ## Common issues
 
-### A place was not found correctly
+### A place wasn't identified correctly
 
-Nearr uses information from shared links to help identify real-world places. Sometimes a post may not include enough information, or the wrong place may be detected.
+Nearr analyzes the video or post you share — what's visible, what's said, what's written, and any location clues available — to identify the real-world place or places it shows. Some videos show more than one place; when that happens, Nearr may surface more than one match. Some videos don't have enough to go on, or the wrong place gets picked.
 
-If this happens, you can choose a different place manually or contact support with the link so we can review it.
+If this happens, you can choose a different place manually, or contact support with the link so we can review it.
 
 ### Notifications or nearby reminders are not working
 
@@ -40,10 +40,8 @@ If permissions are enabled and reminders still are not working, contact support.
 
 ### I want to delete my account or data
 
-Email **andrew.mahran@icloud.com** with your request, and we will help you delete your account or related data.
+You can delete your account directly from within Nearr. If you run into trouble doing that, or have another privacy-related request, email **andrew.mahran@icloud.com** and we'll help.
 
 ## Privacy
 
-Nearr only uses your information to provide the app’s core features, including saving places, showing them on your map, and helping with nearby reminders.
-
-For more details, see the Privacy Policy linked in the app.
+Nearr only uses your information to provide the app's core features, including identifying and saving places, showing them on your map, and helping with nearby reminders. For more details, see the Privacy Policy.
